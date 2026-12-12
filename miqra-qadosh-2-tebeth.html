@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Miqra Qadosh — Shabbat 2 Tébeth · La Voie</title>
+<meta name="description" content="Miqra Qadosh — Shabbat 2 Tébeth · « Que signifie rendre un témoignage complet aujourd’hui ? » Maʿasei 10:42 · Les Membres de La Voie.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cinzel+Decorative:wght@700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap');
+:root{--nuit:#0d2347;--nuit-f:#081832;--or:#c9a84c;--or-c:#e3c876;--or-f:#9a7c2e;--creme:#f5eedc}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'EB Garamond',Georgia,serif;background:linear-gradient(175deg,#050d1c 0%,var(--nuit-f) 40%,var(--nuit) 100%);color:var(--creme);min-height:100vh;line-height:1.7}
+.nav-retour{padding:1rem 1.2rem}
+.nav-retour a{font-family:'Cinzel',serif;font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;text-decoration:none;color:var(--or);opacity:.85}
+.wrap{max-width:680px;margin:0 auto;padding:0 1.1rem 4rem}
+
+/* ── COUVERTURE ── */
+.couverture{width:100%;border-radius:14px;overflow:hidden;box-shadow:0 6px 32px rgba(0,0,0,.55);margin-bottom:1.6rem}
+.couverture img{display:block;width:100%;height:auto}
+
+/* ── HEADER ── */
+header{text-align:center;padding:.6rem 0 1.8rem}
+.badge-shabbat{display:inline-block;font-family:'Cinzel',serif;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--nuit-f);background:linear-gradient(135deg,var(--or-c),var(--or-f));border-radius:999px;padding:.35rem 1.1rem;margin-bottom:1rem}
+h1{font-family:'Cinzel Decorative',serif;font-size:clamp(1.4rem,6vw,2rem);color:var(--creme);letter-spacing:.04em;line-height:1.25}
+.sous{font-family:'Cinzel',serif;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--or);margin-top:.6rem}
+.date-heb{font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.14em;color:var(--or);opacity:.75;margin-top:.5rem}
+.sep{display:flex;align-items:center;gap:1rem;margin:1.8rem auto;max-width:320px}
+.sep .l{flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--or))}
+.sep .l:last-child{background:linear-gradient(90deg,var(--or),transparent)}
+.sep .e{color:var(--or)}
+
+/* ── THÈME ── */
+.theme-bloc{background:rgba(245,238,220,.06);border:1px solid rgba(201,168,76,.3);border-radius:12px;padding:1.4rem 1.3rem;margin-bottom:1.8rem;text-align:center}
+.theme-tit{font-family:'Cinzel Decorative',serif;font-size:1.15rem;color:var(--or-c);letter-spacing:.04em;margin-bottom:.9rem;line-height:1.4}
+.theme-verset{font-style:italic;color:var(--creme);opacity:.92;font-size:1rem;margin-bottom:.4rem}
+.theme-ref{font-family:'Cinzel',serif;font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:var(--or);opacity:.8}
+.theme-lig{width:40px;height:1px;background:var(--or);opacity:.5;margin:1rem auto}
+.theme-question{font-size:.95rem;color:var(--creme);opacity:.88}
+.theme-question b{color:var(--or-c);font-weight:600}
+
+/* ── RUBRIQUES + LECTEURS ── */
+.programme{background:rgba(13,35,71,.5);border:1px solid rgba(201,168,76,.2);border-radius:12px;padding:1.3rem 1.2rem;margin-bottom:1.8rem}
+.prog-titre{font-family:'Cinzel',serif;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--or);margin-bottom:1.1rem;text-align:center}
+.rub{display:flex;gap:.8rem;padding:1rem 0;border-bottom:1px solid rgba(201,168,76,.12)}
+.rub:last-of-type{border-bottom:none}
+.rub-n{color:var(--or);opacity:.7;font-family:'Cinzel',serif;font-size:.85rem;min-width:1.7rem;padding-top:.15rem}
+.rub-body{flex:1;min-width:0}
+.rub-nom{font-size:1.02rem;color:var(--or-c);font-weight:600;line-height:1.35}
+.rub-duree{font-family:'Cinzel',serif;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--or);opacity:.7;margin:.2rem 0 .6rem}
+.partie{margin-top:.7rem}
+.partie-t{font-size:.9rem;color:var(--creme);opacity:.9;margin-bottom:.3rem;font-style:italic}
+.lect{width:100%;height:40px;border-radius:999px;color-scheme:dark}
+.audio-bientot{display:none;font-family:'Cinzel',serif;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--or);opacity:.65;padding:.45rem .8rem;border:1px dashed rgba(201,168,76,.35);border-radius:999px;text-align:center}
+.prog-total{text-align:center;margin-top:1rem;padding-top:.9rem;border-top:1px solid rgba(201,168,76,.15);font-family:'Cinzel',serif;font-size:.7rem;letter-spacing:.14em;color:var(--or-c);text-transform:uppercase}
+
+/* ── RÉFÉRENCES ── */
+.refs{background:rgba(245,238,220,.05);border:1px solid rgba(201,168,76,.22);border-radius:12px;padding:1.2rem 1.3rem;margin-bottom:1.8rem}
+.refs ul{list-style:none;display:flex;flex-wrap:wrap;gap:.45rem .5rem;justify-content:center}
+.refs li{font-family:'Cinzel',serif;font-size:.68rem;letter-spacing:.08em;color:var(--or-c);border:1px solid rgba(201,168,76,.35);border-radius:999px;padding:.3rem .8rem;background:rgba(201,168,76,.07)}
+.fin{text-align:center;font-style:italic;color:var(--creme);opacity:.9;margin:2rem 0 .6rem;line-height:1.9}
+.salut{text-align:center;font-family:'Cinzel Decorative',serif;color:var(--or-c);letter-spacing:.06em;font-size:1.05rem;margin-top:1.2rem;line-height:1.8}
+@media(min-width:900px){.wrap{max-width:760px}}
+@media(max-width:380px){.rub{gap:.5rem}.rub-nom{font-size:.95rem}}
+
+/* ── RETOUR ── */
+.retour{text-align:center;margin-top:2.5rem}
+.retour a{font-family:'Cinzel',serif;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--or);text-decoration:none;border:1px solid rgba(201,168,76,.4);padding:.55rem 1.4rem;border-radius:999px}
+footer{text-align:center;font-family:'Cinzel',serif;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--or);opacity:.6;padding:2.5rem 1rem 1rem}
+</style>
+</head>
+<body>
+
+<div class="nav-retour"><a href="miqra-qadosh.html">← Miqra Qadosh</a></div>
+
+<div class="wrap">
+
+  <header>
+    <span class="badge-shabbat">✦ Shabbat</span>
+    <h1>MIQRA QADOSH<br>Shabbat 2 Tébeth</h1>
+    <p class="sous">Les Membres de La Voie</p>
+    <p class="date-heb">Du vendredi 11 décembre 2026 au coucher du soleil au samedi 12 décembre 2026 au coucher du soleil</p>
+    <div class="sep"><span class="l"></span><span class="e">✦</span><span class="l"></span></div>
+  </header>
+
+  <div class="theme-bloc">
+    <p class="theme-ref" style="margin-bottom:.6rem">Thème du jour</p>
+    <p class="theme-tit">« Que signifie rendre un témoignage complet aujourd’hui ? »</p>
+    <p class="theme-ref" style="margin-bottom:.5rem">Texte central : Maʿasei 10:42</p>
+    <p class="theme-verset">« Il nous a ordonné de prêcher au peuple et de rendre un témoignage complet, attestant que c’est lui qu’Èlohim a établi pour juger les vivants et les morts. »</p>
+  </div>
+
+  <div class="programme">
+    <p class="prog-titre">✦ Programme de l’Abodah</p>
+    <div class="rub"><span class="rub-n">01</span><div class="rub-body"><div class="rub-nom">Chirat d’ouverture : « Nous sommes tes témoins »</div><div class="rub-duree">5 min</div><audio class="lect" controls preload="none" src="m2tebeth-chirat-ouverture.mp3" data-aud></audio><div class="audio-bientot">Audio disponible bientôt</div></div></div><div class="rub"><span class="rub-n">02</span><div class="rub-body"><div class="rub-nom">Téfilah d’ouverture</div><div class="rub-duree">3 min</div><audio class="lect" controls preload="none" src="m2tebeth-tefilah-ouverture.mp3" data-aud></audio><div class="audio-bientot">Audio disponible bientôt</div></div></div><div class="rub"><span class="rub-n">03</span><div class="rub-body"><div class="rub-nom">Enseignement du jour : « Que signifie rendre un témoignage complet aujourd’hui ? »</div><div class="rub-duree">15 min</div><div class="partie"><p class="partie-t">Première partie : De qui sommes-nous les témoins ?</p><audio class="lect" controls preload="none" src="m2tebeth-enseignement-1.mp3" data-aud></audio><div class="audio-bientot">Audio disponible bientôt</div></div><div class="partie"><p class="partie-t">Deuxième partie : Le contenu d’un témoignage complet.</p><audio class="lect" controls preload="none" src="m2tebeth-enseignement-2.mp3" data-aud></audio><div class="audio-bientot">Audio disponible bientôt</div></div><div class="partie"><p class="partie-t">Troisième partie : Notre responsabilité dans la Restauration.</p><audio class="lect" controls preload="none" src="m2tebeth-enseignement-3.mp3" data-aud></audio><div class="audio-bientot">Audio disponible bientôt</div></div></div></div><div class="rub"><span class="rub-n">04</span><div class="rub-body"><div class="rub-nom">Chirat de clôture : « Marchons ensemble dans La Voie »</div><div class="rub-duree">5 min</div><audio class="lect" controls preload="none" src="m2tebeth-chirat-cloture.mp3" data-aud></audio><div class="audio-bientot">Audio disponible bientôt</div></div></div><div class="rub"><span class="rub-n">05</span><div class="rub-body"><div class="rub-nom">Téfilah de clôture</div><div class="rub-duree">4 min</div><audio class="lect" controls preload="none" src="m2tebeth-tefilah-cloture.mp3" data-aud></audio><div class="audio-bientot">Audio disponible bientôt</div></div></div>
+    <p class="prog-total">Durée totale estimée : 32 min</p>
+  </div>
+
+  <div class="refs">
+    <p class="prog-titre">Références principales</p>
+    <ul><li>Maʿasei 1:8</li><li>Maʿasei 10:38–43</li><li>Maʿasei 4:33</li><li>Mattithyahu 28:19–20</li><li>Philippiyim 2:9–11</li><li>Éphésiyim 2:19–20</li><li>Yaḥuānān 13:34–35</li><li>1 Képha 3:15</li></ul>
+  </div>
+
+  <p class="fin">Tal’midim de Yahushuʿah.<br>Témoins de Yahushuʿah.<br>Pour le kabôd de Yahawah.</p>
+  <p class="salut">SHABBAT SHALÔM LAKHÈM !<br>HALLELU-YAH !</p>
+
+  <div class="retour"><a href="miqra-qadosh.html">← Toutes les éditions</a></div>
+</div>
+
+<footer>Les Membres de La Voie</footer>
+
+<script>
+(function(){
+  var els=[].slice.call(document.querySelectorAll('audio[data-aud]'));
+  els.forEach(function(a){
+    a.addEventListener('play',function(){ els.forEach(function(o){ if(o!==a) o.pause(); }); });
+    a.addEventListener('error',function(){ a.style.display='none'; var n=a.nextElementSibling; if(n) n.style.display='block'; });
+  });
+  // Enseignement : trois fichiers successifs
+  var ens=[].slice.call(document.querySelectorAll('audio[data-aud][src*="enseignement"]'));
+  ens.forEach(function(a,i){
+    a.addEventListener('ended',function(){ var s=ens[i+1]; if(s && s.style.display!=='none') s.play(); });
+  });
+})();
+</script>
+
+</body>
+</html>
