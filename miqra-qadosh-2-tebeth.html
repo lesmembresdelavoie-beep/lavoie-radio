@@ -120,6 +120,15 @@ footer{text-align:center;font-family:'Cinzel',serif;font-size:.62rem;letter-spac
   els.forEach(function(a){
     a.addEventListener('play',function(){ els.forEach(function(o){ if(o!==a) o.pause(); }); });
     a.addEventListener('error',function(){ a.style.display='none'; var n=a.nextElementSibling; if(n) n.style.display='block'; });
+    /* Enchaînement automatique: à la fin d'une rubrique, la suivante démarre seule */
+    a.addEventListener('ended',function(){
+      var i=els.indexOf(a)+1;
+      while(i<els.length && els[i].style.display==='none') i++;
+      var nx=els[i]; if(!nx) return;
+      var bloc=nx.closest('.rub,.rubrique,section,article,li')||nx;
+      try{ bloc.scrollIntoView({behavior:'smooth',block:'center'}); }catch(e){}
+      try{ nx.currentTime=0; var pr=nx.play(); if(pr&&pr.catch) pr.catch(function(){}); }catch(e){}
+    });
   });
 })();
 </script>
