@@ -1,6 +1,6 @@
 /* Service Worker — La Voie PWA
    Mete kach app la ajou : chanje NIMEWO vèsyon an chak fwa ou modifye app.html */
-const CACHE = 'lavoie-app-v154';
+const CACHE = 'lavoie-app-v155';
 const FICHIERS = [
   'app.html',
   'manifest.json',
@@ -29,7 +29,7 @@ self.addEventListener('activate', e => {
    Pou fichye ki mizajou souvan (index, app, teks, nouvote), n ajoute yon
    timbre orè (chak minit) pou kraze kach CDN/navigatè yo. */
 const FICHYE_DINAMIK = [
-  'index.html', 'app.html',
+  'index.html', 'app.html', 'calendrier.html',
   'teks-jounen-anime.html', 'teks-data.js',
   'nouvote.json'
 ];
